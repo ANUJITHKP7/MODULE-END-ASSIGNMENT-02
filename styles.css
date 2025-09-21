@@ -1,0 +1,26 @@
+body {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.card {
+  background: white;
+  border-radius: 1.5rem;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.btn-gradient {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
